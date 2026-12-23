@@ -1,6 +1,6 @@
 OPA Gatekeeper is Kubernetes policy engine.
 
-It allows you to defines rules for waht is allowed or forbidden in your cluster.
+It allows you to defines rules for what is allowed or forbidden in your cluster.
 
 Think of it as:
 ```
